@@ -1,0 +1,6 @@
+{
+  "name": "Brinovelle — Contemporary London Fashion",
+  "description": "Brinovelle is a contemporary London fashion and lifestyle label offering considered silhouettes, modern tailoring, everyday dresses, and elevated wardrobe foundations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

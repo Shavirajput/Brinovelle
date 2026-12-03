@@ -1,0 +1,298 @@
+ BRINOVELLE
+WEBSITE DESIGNER & DEVELOPER GUIDE
+Design direction • UX architecture • Front-end implementation • CRO • SEO • QA
+
+PROJECT	SPECIFICATION
+Brand	Brinovelle — fictional contemporary fashion label
+Market	United Kingdom first; United States and selected European markets
+Model	Direct-to-consumer e-commerce
+Design character	Editorial London fashion-house aesthetic; confident, restrained, tactile
+Recommended platform	Shopify Online Store 2.0; headless only with a documented business case
+This document is the build brief for the design and development team. All products, content, claims and operational details are simulated portfolio material.
+
+1. Project Objective & Success Definition
+Build a polished, mobile-first D2C fashion storefront that translates Brinovelle’s brand positioning into a clear shopping experience. The website must make discovery, product evaluation, fit confidence, checkout and post-purchase support feel coherent and trustworthy.
+Create a distinctive visual identity that is recognisably Brinovelle and not a generic fashion Shopify theme.
+Make product imagery, fit information, materials and styling the centre of product evaluation.
+Support fast discovery across collections, sizes, colours and product types.
+Reduce purchase uncertainty with clear delivery, returns, size guidance and transparent pricing.
+Provide a technically sound, accessible, measurable foundation that TSM Nexus can audit and optimise.
+Use only fictional demo products and clearly labelled illustrative content in the portfolio build.
+Primary conversion journey
+Landing page → collection discovery → product detail → size/variant selection → add to bag → cart → checkout → confirmation → post-purchase communication.
+Build principles
+Mobile-first, not mobile-adapted.
+Editorial visual storytelling balanced with practical commerce usability.
+Fast, accessible, predictable and easy to maintain.
+No dark patterns, hidden costs or fabricated trust signals.
+Measure the funnel from first meaningful interaction through purchase.
+2. Brand Guardrails & Design System
+Brinovelle’s established direction is a contemporary London fashion label: modern, refined, confident and wearable. The visual system should feel editorial and tactile, with controlled use of colour, strong typography and generous whitespace.
+Token	HEX	Usage
+Oxblood	#5A1F2B	Primary brand colour; selected navigation, buttons, highlights
+Porcelain	#F6F1EA	Primary warm background and editorial panels
+Ink Black	#191719	Primary text, footer and high-contrast elements
+Warm Stone	#B8AA9D	Secondary surfaces, dividers and neutral accents
+Muted Rose	#C69A9C	Limited soft accent; supporting labels or campaign details
+Antique Brass	#A88A58	Restrained premium accent; never overuse
+Typography
+Role	Direction	Implementation notes
+Display / campaign headlines	High-contrast editorial serif (e.g. Cormorant Garamond or approved equivalent)	Use sparingly for campaign statements and large editorial moments.
+Navigation / UI / body	Clean sans-serif (e.g. Inter)	Prioritise legibility, compact UI rhythm and consistent weights.
+Product titles	Sans-serif or restrained serif according to approved Figma system	Keep product names clear and scannable.
+Visual rules
+Use a restrained palette: Oxblood is a brand anchor, not a background for every section.
+Prefer full-bleed editorial imagery for selected campaign modules; retain clean product-card backgrounds.
+Use consistent image ratios within each collection grid.
+Use subtle borders and spacing rather than heavy shadows, gradients or decorative UI.
+Buttons must have clear hierarchy, visible focus states and readable labels.
+Do not imitate another fashion house’s logo, campaign, layout or distinctive trade dress.
+Photography & asset direction
+Campaign imagery: editorial, natural movement, confident poses, architectural or understated urban settings.
+Product imagery: consistent front, back, side, detail and fabric close-up views; show garment drape accurately.
+Fit content: use model height and worn size only when known and documented; never invent model measurements.
+Ensure image colour reflects the actual demo product colour; avoid heavy filters that misrepresent garments.
+Prepare responsive AVIF/WebP derivatives, descriptive filenames and meaningful alt text.
+Use licensed, commissioned or otherwise authorised assets. Keep an asset register with source and usage rights.
+3. Information Architecture & Sitemap
+Page / template	Required modules and functionality
+Home	Announcement bar (optional), header, hero campaign, shop-by-category, featured edit, new arrivals, brand story, editorial content, email sign-up, footer.
+Shop landing	Category tiles, collection navigation, campaign feature, new-in and curated edits.
+Collection / PLP	Breadcrumbs, title/intro, filters, sorting, product grid, quick-add where suitable, pagination or load-more, SEO copy where useful.
+Product / PDP	Gallery, product title, price, colour/size variants, fit notes, size guide, availability, add-to-bag, delivery/returns summary, fabric/care, styling suggestions.
+Editorial / Journal	Article index, article detail, related products, author/date only if real within the simulation.
+About	Brand point of view, design philosophy and verified/clearly fictional company story.
+Help / FAQ	Shipping, returns, exchanges, sizing, care, payment, order tracking and contact.
+Search	Search input, suggestions, result count, filters, empty state and typo tolerance.
+Cart	Line items, variants, quantity controls, remove, subtotal, shipping/duty note, checkout CTA.
+Checkout	Use platform-native secure checkout; show costs, delivery options and policy links clearly.
+Account / order status	Account sign-in where enabled, order history and tracking integration.
+Legal / policy	Privacy, cookies, terms, shipping, returns and accessibility statement; review for target jurisdictions.
+4. Page-by-Page UX & Content Requirements
+Homepage
+Above the fold: one clear campaign proposition, strong hero image, one primary CTA and a secondary path to shop.
+Header: logo, Shop, New In, Clothing, Journal/About, search, account and bag; collapse cleanly on mobile.
+Show category entry points before long brand storytelling.
+Feature a focused edit or bestsellers only when product data supports the labels.
+Include a concise brand statement and a clear email value exchange.
+Footer: customer service, policies, social links, newsletter and market/currency selector if supported.
+Collection page
+Make collection title and product count clear; avoid oversized editorial content pushing products too far down.
+Filters: category, size, colour, price and availability as relevant to catalogue data.
+Sorting: featured, newest, price low-high and price high-low.
+Keep filters usable on small screens with clear apply/reset controls.
+Product cards: image, name, price, colour swatches, sale price only when genuine and quick-add only if variant selection is safe.
+Preserve selected filters in URL/query state where practical for sharing and navigation.
+Product detail page
+Place title, price, colour selection, size selection and add-to-bag in a clear decision area.
+Size guide must be accessible beside the size selector; include garment measurements and measurement instructions.
+Show model fit details only when verified; add garment-specific fit notes such as relaxed, regular or fitted.
+Display fabric composition, care, product description and country of origin only when verified.
+Show stock state accurately; do not invent urgency or low-stock messaging.
+Summarise delivery and returns near the purchase action; link to full policies.
+Use product recommendations for complementary styling, not unrelated filler.
+Ensure gallery supports swipe, thumbnails, zoom or high-resolution detail without harming performance.
+Cart & checkout
+Show selected size/colour and allow easy edits before checkout.
+Make item price, discounts, subtotal, shipping/tax estimate and any duties clear as early as the platform allows.
+Do not preselect optional marketing consent or add paid extras by default.
+Use guest checkout where possible and minimise unnecessary fields.
+Provide clear error states and preserve cart contents after recoverable errors.
+Use Shopify-hosted checkout or approved platform-native checkout; do not build a custom payment form.
+5. Responsive Design Requirements
+Viewport	Design expectations
+Small mobile: 320–374 px	No horizontal overflow; compact header; single-column product detail; touch-friendly controls.
+Mobile: 375–767 px	Mobile-first navigation; 2-column grid where imagery remains legible; sticky purchase action only if it does not obscure content.
+Tablet: 768–1023 px	Flexible grid; balanced image/text layouts; filters remain accessible.
+Desktop: 1024–1439 px	Editorial layouts, 3–4 column grids as appropriate, controlled content width.
+Large desktop: 1440 px+	Avoid stretched text and oversized product cards; use max-width containers and intentional whitespace.
+Minimum interaction target: aim for 44 × 44 CSS pixels for primary touch controls. Test portrait and landscape layouts, browser zoom and long product names.
+6. Figma Deliverables & Handoff
+Brand foundations: colour tokens, type scale, spacing scale, grid, radii, borders, shadows and icon rules.
+Component library: header, mobile menu, buttons, form controls, product card, swatches, size selector, filter drawer, accordions, modal, toast, cart line item and footer.
+High-fidelity screens: home, shop landing, collection, product detail, search, cart, journal, about, FAQ and key responsive states.
+Responsive variants: at minimum mobile and desktop for every template; tablet behaviour documented.
+Interaction prototypes: navigation, filters, variant selection, size guide, add-to-cart, cart editing, search and menu states.
+States: loading, empty, error, unavailable size, sold out, sale, validation error, success and disabled.
+Design annotations: spacing, component behaviour, image aspect ratios, breakpoints and accessibility notes.
+Asset handoff: optimised image exports, SVG logos/icons, font licensing notes and naming convention.
+7. Front-End Architecture & Implementation
+Recommended platform
+Use Shopify Online Store 2.0 with a maintainable theme architecture as the default. Use native Shopify product, collection, cart, search, discount and checkout capabilities wherever they meet requirements. Consider headless only when there is a documented requirement that cannot be met cleanly with a theme and the business accepts the additional engineering and maintenance overhead.
+Implementation standards
+Use reusable sections, blocks and snippets; avoid one-off hard-coded page templates.
+Keep content editable through Shopify customiser/metafields where appropriate.
+Model products with consistent fields: title, handle, description, price, SKU, images, colour, size, material, care, fit notes, inventory and SEO metadata.
+Use Shopify variant options for size and colour; define a consistent naming convention and ordering.
+Use semantic HTML and native form controls; avoid unnecessary custom widgets.
+Use progressive enhancement and ensure core navigation and purchasing work without fragile client-side dependencies.
+Keep JavaScript modular and load non-critical scripts only when needed.
+Use a documented CSS naming/token strategy; avoid uncontrolled global styles.
+Use version control, staging theme, pull-request review and a documented release process.
+Keep third-party apps to a minimum; document owner, purpose, data access, performance cost and renewal cost for each.
+Suggested component inventory
+Component	Behaviour / notes
+SiteHeader	Responsive nav, search, account, bag count, sticky behaviour tested for CLS.
+AnnouncementBar	Optional; editable; dismissible only if useful; no fake countdowns.
+MegaMenu / MobileDrawer	Keyboard accessible, focus managed, clear close and escape behaviour.
+ProductCard	Consistent media ratio, title, price, colour options, accessible link and optional quick add.
+ProductGallery	Responsive images, thumbnails, swipe, zoom and alt text.
+VariantSelector	Accessible size/colour options, unavailable state and selected state.
+SizeGuide	Modal or drawer with size chart, measurement guide and fit context.
+FilterDrawer	Accessible filters, selected chips, result count, reset/apply.
+Accordion	Keyboard accessible; used for product details and FAQs.
+CartDrawer / CartPage	Live line-item updates, quantity, remove, subtotal and clear error handling.
+NewsletterForm	Consent-aware, clear value proposition, validation and success state.
+8. Product Data & Content Model
+Field	Requirement
+Product identity	Product title, handle, product type, vendor/brand and unique SKU for each variant.
+Variants	Size and colour options with consistent labels, SKU, price, inventory and availability.
+Media	Primary image, alternate angles, detail images, campaign/lifestyle images and meaningful alt text.
+Description	Short benefit-led summary followed by detailed description; avoid unsupported performance or material claims.
+Fit	Fit category, garment measurements, model height/worn size only when confirmed.
+Materials & care	Composition and care instructions sourced from approved product specification.
+Commerce	Price, compare-at price only for legitimate reference pricing, stock status, shipping restrictions.
+SEO	Unique title, meta description, canonical handling, image alt text and clean URL.
+Compliance	Country-of-origin, safety, fibre and consumer disclosures as required and verified.
+Demo data rule: all fictional product names, descriptions, prices, stock counts and reviews must be clearly treated as prototype data. Never publish fabricated customer reviews, ratings, endorsements or sustainability certifications as genuine.
+9. SEO, Discoverability & Structured Data
+Assign one clear search intent and primary topic to each collection and key landing page.
+Use descriptive, unique title tags and meta descriptions; avoid duplicate collection copy.
+Maintain logical heading hierarchy and crawlable internal links.
+Use clean product and collection URLs; implement redirects when handles change.
+Add product structured data using accurate product, price, currency, availability and variant information.
+Use breadcrumb structured data and visible breadcrumbs where appropriate.
+Generate XML sitemap and maintain robots directives; do not block important product assets.
+Add canonical tags for filter/sort states to reduce duplicate indexing issues.
+Optimise image file size, dimensions, format and alt text.
+Create useful editorial content around styling, garment care, fit and wardrobe planning; avoid thin keyword pages.
+Set market/language targeting correctly if separate regional storefronts or translated content are introduced.
+Structured data must match visible page content and actual commerce data. Do not mark up fabricated reviews or unavailable offers.
+10. Performance & Core Web Vitals
+Metric	Target	Engineering focus
+LCP	≤ 2.5 seconds	Prioritise hero/product image, preload only the true LCP asset, efficient server response.
+INP	≤ 200 milliseconds	Reduce JavaScript work, avoid long tasks, optimise event handlers and third-party scripts.
+CLS	≤ 0.1	Reserve image/video dimensions, stable fonts, predictable banners and non-shifting components.
+Serve responsive AVIF/WebP images with correct srcset/sizes; lazy-load below-the-fold imagery.
+Do not lazy-load the primary above-the-fold hero/LCP image.
+Use font-display: swap and limit font families/weights; preload only critical fonts.
+Remove unused theme code and audit app scripts regularly.
+Defer non-critical scripts and load analytics/marketing tags responsibly.
+Test on mid-range mobile devices and throttled networks, not only a high-end desktop.
+Record Lighthouse lab results and field Core Web Vitals after launch; lab scores are diagnostic, not a substitute for field data.
+11. Accessibility & Inclusive UX
+Target WCAG 2.2 AA as the implementation standard, subject to a formal accessibility review.
+Semantic landmarks, headings and descriptive link text.
+Keyboard access for menus, filters, modals, galleries, accordions and variant selectors.
+Visible focus indicators and logical focus order; return focus after modal close.
+Text and controls meet contrast requirements; do not rely on colour alone for selected/error states.
+Form labels, instructions and error messages are programmatically associated.
+Meaningful alt text for informative imagery; empty alt for decorative imagery.
+Respect reduced-motion preferences and avoid autoplay motion that distracts or blocks tasks.
+Ensure zoom/reflow works and content remains usable at 200% zoom.
+12. Analytics, CRO & TSM Nexus Measurement
+Implement a consent-aware analytics setup before launch. Confirm event names, parameters and ownership in a tracking plan; validate events in debug mode and test against actual storefront actions.
+Event	Trigger / key parameters
+view_item_list	Collection/search results displayed; item_list_id, item_list_name, items.
+select_item	Product selected from a list; item_id, item_name, list context.
+view_item	Product detail viewed; item_id, item_name, price, currency, variant.
+select_variant	Size/colour selected; item_id, selected size, colour, availability.
+add_to_cart	Item added; item_id, quantity, price, variant.
+view_cart	Cart opened; cart value, item count, items.
+begin_checkout	Checkout initiated; value, currency, items.
+purchase	Order completed; transaction_id, value, tax, shipping, currency, items.
+search	Search submitted; search_term, result count.
+newsletter_signup	Valid consented sign-up; form location and campaign source.
+CRO hypotheses to test
+Does more detailed fit guidance increase size selection and reduce size-related returns?
+Does a clearer delivery/returns summary near the CTA improve add-to-cart rate?
+Do alternate product imagery angles improve product engagement and conversion?
+Does collection filter usability improve product discovery on mobile?
+Do coordinated outfit recommendations increase items per order without harming conversion?
+Does simplifying navigation reduce search exits and improve product-list engagement?
+Use controlled experiments where traffic supports them. If volume is insufficient, use usability testing, session diagnostics and qualitative feedback. Do not claim conversion lifts without validated measurement.
+13. Trust, Privacy & Commerce Compliance
+Show accurate business/contact information appropriate to the fictional prototype and label the project clearly as a demo.
+Publish clear shipping, returns, cancellation, privacy, cookie and terms information after jurisdiction-specific review.
+Obtain valid consent for non-essential cookies/marketing where required; provide preference controls.
+Use secure platform-native checkout and never store raw payment-card details in the storefront.
+Make final prices, discounts, delivery charges, taxes and duties transparent for the customer’s market.
+Ensure product composition, care, origin, availability and claims are accurate and substantiated.
+Do not use fake reviews, fake scarcity, false countdowns, misleading sale anchors or invented press logos.
+14. Quality Assurance & Testing Plan
+Test area	Acceptance checks
+Functional	Navigation, search, filters, variants, size guide, add/remove/update cart, checkout handoff, forms and links work.
+Responsive	No overflow or broken layouts at defined breakpoints; product imagery and controls remain usable.
+Browser/device	Current Chrome, Safari, Firefox and Edge; iOS Safari and Android Chrome on representative devices.
+Accessibility	Keyboard-only journey, screen-reader spot checks, focus, contrast, labels, errors and zoom/reflow.
+Performance	Core Web Vitals diagnostics, image payload, script audit, mobile throttling and layout stability.
+SEO	Indexability, titles, meta, canonical, sitemap, robots, structured data and redirects.
+Analytics	Events fire once with correct parameters; consent choices respected; purchase event validated.
+Commerce	Correct prices, currencies, stock states, shipping settings, tax/duty messaging and policy links.
+Content	Spelling, image rights, alt text, product attributes, no placeholder content or unsupported claims.
+Security	Platform updates, app permissions, least privilege, secure integrations and no exposed secrets.
+Pre-launch checklist
+All key templates reviewed and approved at mobile and desktop sizes.
+All demo product data and images checked; portfolio/demo status clearly disclosed.
+Checkout, test order, confirmation and transactional email flows validated.
+Policies, contact routes, shipping settings and return information reviewed.
+Analytics, consent management and pixels tested.
+Redirects, domain, SSL, favicon, social metadata and sitemap checked.
+Backup/export and rollback plan documented; production release owner assigned.
+15. Delivery Plan, Roles & Handover
+Workstream	Owner	Deliverables
+Brand/design system	Designer	Tokens, typography, component library, responsive Figma screens, prototypes and asset pack.
+UX/content	Designer + content owner	Sitemap, page hierarchy, product content templates, microcopy and policy content requirements.
+Theme/front-end	Front-end developer	Theme setup, reusable sections, templates, responsive implementation and documented code.
+Commerce configuration	Developer / commerce owner	Products, variants, collections, shipping, taxes, payments and checkout settings.
+SEO & analytics	SEO/analytics owner	Metadata, structured data, redirects, tracking plan, consent and validation.
+QA & release	Developer + reviewer	Test results, issue log, accessibility/performance review, launch checklist and rollback plan.
+Suggested milestone sequence
+Milestone 1 — Discovery and content/data inventory.
+Milestone 2 — Wireframes, visual direction and design-system approval.
+Milestone 3 — High-fidelity responsive design and interaction prototype.
+Milestone 4 — Theme build, content integration and commerce configuration.
+Milestone 5 — Analytics, SEO, accessibility and performance pass.
+Milestone 6 — Cross-device QA, stakeholder sign-off and controlled launch.
+Milestone 7 — Post-launch monitoring and first optimisation backlog.
+Handover package
+Approved Figma file and component library.
+Brand and asset usage guide with licensed asset register.
+Theme source/repository, environment notes and deployment instructions.
+Product/content data schema and sample import file.
+App/integration register with access owner and purpose.
+SEO and analytics implementation notes.
+QA report, known issues and prioritised optimisation backlog.
+Credentials transferred securely through an approved password manager; never embed credentials in documentation.
+16. TSM Nexus 13-Layer Audit Mapping
+Audit layer	Brinovelle evaluation focus
+1. Brand & positioning	Brand clarity, visual consistency, value proposition and differentiation.
+2. Audience & intent	Persona relevance, journey intent and category/product matching.
+3. Information architecture	Navigation, taxonomy, findability and content hierarchy.
+4. UX & usability	Interaction clarity, mobile usability, forms and task completion.
+5. Conversion architecture	CTA hierarchy, PDP decision support, cart and checkout friction.
+6. Content & merchandising	Product descriptions, imagery, fit data, collection storytelling and merchandising.
+7. SEO & discoverability	Technical SEO, on-page relevance, internal links, structured data and indexability.
+8. Technical health	Theme quality, errors, integrations, maintainability and security hygiene.
+9. Performance	LCP, INP, CLS, payload, image delivery and script weight.
+10. Accessibility	WCAG-oriented semantics, keyboard, contrast, labels and focus.
+11. Trust & compliance	Policies, transparency, authentic proof, privacy and substantiated claims.
+12. Analytics & intelligence	Event coverage, attribution, funnel visibility, data quality and reporting.
+13. Retention & commercial readiness	Email flows, repeat-purchase experience, inventory signals and contribution economics.
+The 144-parameter audit should be applied to the implemented experience using observable evidence. Findings must include severity, affected URL/template, evidence, business implication, recommended fix, owner and validation method.
+17. Final Build Acceptance Criteria
+The site is visually consistent with the approved Brinovelle identity and clearly distinct from other TSM Nexus portfolio brands.
+Every required template is complete, responsive and populated with coherent demo content.
+Core shopping journey works end-to-end using test mode and platform-native checkout.
+Product variants, fit guidance, price and stock information behave accurately.
+Accessibility, SEO, performance and analytics checks have documented results.
+All third-party integrations are documented and justified.
+No fabricated reviews, customer outcomes, certifications, stock urgency or unverified claims are presented as real.
+Source files, documentation, access ownership and handover materials are complete.
+Appendix — Developer Notes & Open Decisions
+Confirm exact logo asset and clear-space/minimum-size rules from the approved brand identity file before implementation.
+Confirm font selection and licence; the suggested typefaces are implementation candidates, not final locked assets.
+Confirm product catalogue size, SKU/variant structure, size chart system and inventory source.
+Confirm UK-first shipping/returns configuration and how US/EU duties and taxes will be displayed.
+Confirm analytics platform, consent-management solution and marketing integrations before adding scripts.
+Confirm whether the demo uses Shopify test mode or a non-transactional prototype; never accept real payments for a portfolio simulation.
